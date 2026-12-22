@@ -8,7 +8,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQL-4169E1?logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811)
 
-![Customer-Behavior-Analysis](Dashboard.png)
+![Customer Behavior Dashboard](Dashboard.PNG)
 
 </div>
 
